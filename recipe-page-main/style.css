@@ -1,0 +1,162 @@
+/*Image*/
+img {
+    display: block; 
+    width: 920px;
+    border-radius: 15px;
+}
+
+/*Footer attribution*/
+.attribution { 
+    font-size: 0.6875rem; 
+    text-align: center; 
+}
+
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
+}
+
+/*Typography*/
+@font-face {
+    font-family: 'Outfit'; 
+    src: url('./assets/fonts/outfit/Outfit-VariableFont_wght.ttf') format('truetype'); 
+    font-weight: 100 900; 
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'YoungSerif'; 
+    src: url('./assets/fonts/young-serif/YoungSerif-Regular.ttf') format('truetype'); 
+    font-weight: 400; 
+    font-style: normal;
+}
+
+/*Headings*/
+h1 {
+    font-family: 'YoungSerif'; 
+    font-weight: 600; 
+    font-size: 32px;
+}
+
+h2 {
+    font-family: 'YoungSerif'; 
+    font-weight: 600; 
+    font-size: 24px;
+    color: hsl(14, 45%, 36%);
+}
+
+h3 {
+    font-family: 'Outfit'; 
+    font-weight: 600; 
+    font-size: 20px;
+    color: hsl(332, 51%, 32%);
+}
+
+/*Lists*/
+ol {
+    font-family: 'Outfit'; 
+    font-weight: 700; 
+    font-size: 16px; 
+    color: hsl(14, 45%, 36%);
+}
+
+.prep-card ul {
+    color:hsl(332, 51%, 32%);
+}
+
+.ingredients ul {
+    color: hsl(14, 45%, 36%);
+}
+
+/*Body paragraphs*/
+body p {
+    font-family: 'Outfit'; 
+    font-weight: 400; 
+    font-size: 16px;
+    color: hsl(30, 10%, 34%);
+}
+
+/*Colours/Display*/
+body {
+    background-color: #F3E5D8;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center; /*centre the card horizontally*/
+    align-items: center; /*centre the card vertically*/
+}
+
+.recipe-card {
+    background-color: #FFFFFF;
+    padding: 40px;
+    border-radius: 15px;
+    max-width: 1000px;
+    width: 90%;
+    box-sizing: border-box;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+.prep-card {
+    background-color: hsl(330, 100%, 98%); /*for the prep card*/
+    border-radius: 15px;
+    padding: 15px;
+}
+
+.data {
+    color: hsl(14, 45%, 36%); /*for numerical data in the table*/
+}
+
+hr {
+    border: none; /*remove browser default border*/
+    height: 1px; /*line thickness*/
+    background-color: #E3DDD7; /*line colour*/
+    margin: 30px 0; /*space/margin below and above the line*/
+}
+
+/*Table*/
+table {
+    width: 100%; 
+    border-collapse: collapse; /*no gaps between table borders*/
+}
+
+tr:not(:last-child) {
+    border-bottom: 1px solid #E3DDD7; /*select all rows except the last one and all a grey line between rows*/
+}
+
+td {
+    padding: 12px 20px; /*space inside cells: (top/bottom and left/right)*/
+}
+
+/*Screen sizes*/
+/*Phone*/
+@media (max-width: 480px) {
+    .card {
+        width: 100%; 
+        border-radius: 0; 
+        padding: 20px;
+    }
+
+    img {
+        width: 100%;
+    }
+}
+
+/*Tablet*/
+@media (max-width: 768px) {
+    .card {
+        width: 100%; 
+        border-radius: 0; 
+        padding: 20px;
+    }
+
+    img {
+        width: 100%;
+    }
+}
+
+/*Laptop*/
+@media (max-width: 1440px) {
+    img {
+        width: 100%;
+    }
+}
